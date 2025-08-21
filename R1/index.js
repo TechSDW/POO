@@ -164,10 +164,10 @@ function verificaçao(primeiro_pers, segundo_pers){
     }
 
     if(vitorias > 1){
-        return primeiro_pers.descriçao()
+        return "O vencedor foi o: \n" + primeiro_pers.descriçao()
     }
     else if (vitorias == 1){
-        return segundo_pers.descriçao()
+        return "O vencedor foi o: \n" + segundo_pers.descriçao()
     }
     return console.log("Empate")
 }
